@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/Karankumar0701/Leetcode/tree/master/0001-two-sum) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Karankumar0701/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0704-binary-search](https://github.com/Karankumar0701/Leetcode/tree/master/0704-binary-search) |
 | [0881-boats-to-save-people](https://github.com/Karankumar0701/Leetcode/tree/master/0881-boats-to-save-people) |
 ## Hash Table
 |  |
@@ -20,6 +21,7 @@
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Karankumar0701/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0704-binary-search](https://github.com/Karankumar0701/Leetcode/tree/master/0704-binary-search) |
 ## Greedy
 |  |
 | ------- |
