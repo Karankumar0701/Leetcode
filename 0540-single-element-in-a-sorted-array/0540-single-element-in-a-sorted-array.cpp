@@ -2,9 +2,9 @@ class Solution {
 public:
     int singleNonDuplicate(vector<int>& arr) {
        int n= arr.size();
-       if(n==1) return arr[0];
-       if(arr[0]!=arr[1]) return arr[0];
-       if(arr[n-1]!=arr[n-2]) return arr[n-1];
+       if(n==1) return arr[0];// arr[1]={1}
+       if(arr[0]!=arr[1]) return arr[0];  // arr[n]={1,2,3,3...}
+       if(arr[n-1]!=arr[n-2]) return arr[n-1]; // arr[n]={1,1,2,3...5,5,7}
        int lo=0, hi=n-1;
             while(lo<=hi){
                 int mid=lo + (hi-lo)/2;
